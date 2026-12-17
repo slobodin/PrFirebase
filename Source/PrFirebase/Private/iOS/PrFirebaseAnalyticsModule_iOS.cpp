@@ -6,6 +6,7 @@
 
 #if WITH_FIREBASE && PLATFORM_IOS
 #include "IOSAppDelegate.h"
+#include "Apple/AppleStringUtils.h"
 
 #import <Firebase.h>
 
